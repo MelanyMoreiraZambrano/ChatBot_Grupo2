@@ -1,0 +1,29 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_battle
+  - ask_casualties
+  - ask_outcome
+  - help
+
+entities:
+  - battle_name
+
+slots:
+  battle_name:
+    type: text
+
+responses:
+  utter_greet:
+    - text: "¡Hola! Soy tu chatbot sobre la Primera Guerra Mundial. ¿Sobre qué batalla quieres saber?"
+
+  utter_goodbye:
+    - text: "¡Hasta luego!"
+
+  utter_help:
+    - text: "Puedo contarte sobre batallas de la WWI. Solo pregunta por cualquier batalla y te daré información."
+
+actions:
+  - action_battle_info

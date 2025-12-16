@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot WWI - Batallas de la Primera Guerra Mundial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="container">
+        
+        <!-- ENCABEZADO -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    CENTRO DE COMANDO - WWI
+                </h1>
+                <p class="subtitle">Archivo de Batallas de la Primera Guerra Mundial - Sistema de Inteligencia Militar</p>
+            </div>
+        </header>
+
+        <!-- ÁREA DE CHAT -->
+        <div class="chat-container">
+            
+            <!-- MENSAJE DE BIENVENIDA -->
+            <div class="welcome-message">
+                <h2>Bienvenido al Centro de Inteligencia Militar</h2>
+                <p>Consulta información detallada sobre batallas, beligerantes, ubicaciones, resultados, bajas y más de la Primera Guerra Mundial (1914-1918)</p>
+                <p style="font-size: 12px; color: #999; margin-top: 10px;">Puedes hacer preguntas de seguimiento sobre la misma batalla</p>
+                
+                <!-- BOTONES DE EJEMPLO -->
+                <div class="quick-buttons">
+                    <button class="quick-btn" onclick="askBattle('Battle of Champagne')">Battle of Champagne</button>
+                    <button class="quick-btn" onclick="askBattle('Battle of Soissons')">Battle of Soissons</button>
+                    <button class="quick-btn" onclick="askBattle('Battle of Gaza')">Battle of Gaza</button>
+                    <button class="quick-btn" onclick="askBattle('Battle of Krithia')">Battle of Krithia</button>
+                </div>
+            </div>
+
+            <!-- ÁREA DE MENSAJES -->
+            <div class="messages" id="messages"></div>
+        </div>
+
+        <!-- ÁREA DE ENTRADA -->
+        <footer class="footer">
+            <form class="input-form" onsubmit="sendMessage(event)">
+                <input 
+                    type="text" 
+                    class="input-field" 
+                    id="messageInput" 
+                    placeholder="Escribe el nombre de una batalla... (ej: Verdun, Somme, Galípolis)"
+                    autocomplete="off"
+                >
+                <button type="submit" class="send-btn">
+                    <span>Enviar</span>
+                    <span class="arrow">→</span>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- SCRIPT JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

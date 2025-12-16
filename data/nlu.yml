@@ -1,0 +1,50 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hola
+    - buenos días
+    - hola chatbot
+    - hey
+    - qué tal
+
+- intent: goodbye
+  examples: |
+    - adiós
+    - hasta luego
+    - bye
+    - chao
+    - me voy
+
+- intent: ask_battle
+  examples: |
+    - ¿qué pasó en [Battle of Verdun](battle_name)?
+    - cuéntame sobre [Battle of the Somme](battle_name)
+    - información sobre [Battle of Gallipoli](battle_name)
+    - detalles de [Tannenberg](battle_name)
+    - ¿cuándo fue [Battle of Cambrai](battle_name)?
+    - habla sobre [Battle of Jutland](battle_name)
+    - ¿quién ganó en [Battle of Passchendaele](battle_name)?
+
+- intent: ask_casualties
+  examples: |
+    - ¿cuántas bajas hubo?
+    - información sobre víctimas
+    - cuánta gente murió
+    - número de muertos
+    - pérdidas en la batalla
+
+- intent: ask_outcome
+  examples: |
+    - ¿quién ganó?
+    - ¿cuál fue el resultado?
+    - cómo terminó
+    - ¿quién resultó victorioso?
+
+- intent: help
+  examples: |
+    - ayuda
+    - qué puedes hacer
+    - cuáles son tus funciones
+    - ¿en qué me ayudas?
